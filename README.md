@@ -125,5 +125,5 @@ Tautkan akun Guest ke <b>Email &amp; Kata Sandi</b> di menu <b>Setelan</b> sebel
 ---
 
 <div align="center">
-  <sub>&copy; COSMIC MAX — Official Android Release Channel</sub>
+  <sub>&copy; COSMIC MAX — by <b>Alifion Labs</b></sub>
 </div>
