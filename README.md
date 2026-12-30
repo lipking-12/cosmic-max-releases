@@ -21,7 +21,7 @@
 
 <br/>
 
-[**Download APK**](#-cara-install--update) · [**Mode Game**](#-mode-permainan) · [**Sistem Rank**](#-sistem-rank-musiman) · [**Arena & Skin**](#-koleksi-arena--skin-bidak) · [**FAQ**](#-faq)
+[**Download APK**](#cara-install--update) · [**Mode Game**](#mode-permainan) · [**Sistem Rank**](#sistem-rank-musiman) · [**Arena & Skin**](#koleksi-arena--skin-bidak) · [**FAQ**](#faq)
 
 </div>
 
