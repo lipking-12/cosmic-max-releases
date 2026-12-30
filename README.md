@@ -1,15 +1,19 @@
 <div align="center">
 
-# COSMIC MAX — Catur Taktis
+# COSMIC MAX
+### *Tactical Hero Chess Arena*
 
-**Game catur taktis futuristik dengan skill aktif, perisai energi, efek arena 60 FPS, serta mode Online Ranked & Classic.**
-
-[![Latest Release](https://img.shields.io/github/v/release/lipking-12/cosmic-max-releases?label=Versi%20Terbaru&color=22d3ee&style=for-the-badge)](https://github.com/lipking-12/cosmic-max-releases/releases/latest)
-[![Platform](https://img.shields.io/badge/Platform-Android%20ARM64-0ea5e9?style=for-the-badge&logo=android&logoColor=white)](https://github.com/lipking-12/cosmic-max-releases/releases/latest)
+**Catur taktis futuristik dengan skill aktif, perisai energi, efek arena 60 FPS, serta mode Online Ranked & Classic.**
 
 <br/>
 
-**[Download APK Terbaru (COSMIC-MAX-Android-arm64.apk)](https://github.com/lipking-12/cosmic-max-releases/releases/latest/download/COSMIC-MAX-Android-arm64.apk)**
+[![Download APK](https://img.shields.io/badge/DOWNLOAD_APK-COSMIC_MAX_ANDROID-06b6d4?style=for-the-badge&logo=android&logoColor=white&labelColor=0f172a)](https://github.com/lipking-12/cosmic-max-releases/releases/latest/download/COSMIC-MAX-Android-arm64.apk)
+
+<br/>
+
+[![Latest Version](https://img.shields.io/github/v/release/lipking-12/cosmic-max-releases?style=flat-square&label=Versi&color=22d3ee&labelColor=0f172a)](https://github.com/lipking-12/cosmic-max-releases/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/lipking-12/cosmic-max-releases/total?style=flat-square&label=Total%20Unduhan&color=38bdf8&labelColor=0f172a)](https://github.com/lipking-12/cosmic-max-releases/releases)
+[![Release Date](https://img.shields.io/github/release-date/lipking-12/cosmic-max-releases?style=flat-square&label=Update%20Terakhir&color=f59e0b&labelColor=0f172a)](https://github.com/lipking-12/cosmic-max-releases/releases/latest)
 
 </div>
 
@@ -23,20 +27,18 @@
 | **Mode Classic** | Aturan catur klasik dengan skak, skakmat, dan timer kompetitif. |
 | **Multiplayer & Ranked** | Matchmaking Online, Custom Room (`6 digit`), sistem Rank musiman, dan Leaderboard global. |
 | **Sosial** | Tambah teman via ID (`CM-XXXXXX`), undang Friendly Match, dan World Chat. |
-| **Kustomisasi Arena & Bidak** | Arena tematik (*Astral Phoenix*, *Colosseum Arena*, *Asgard Bifrost*, *Festival Malam*) & koleksi skin bidak termasuk hadiah musiman (*Astral Vanguard* & *Solar Eclipse*). |
+| **Arena & Skin Bidak** | *Astral Phoenix*, *Colosseum Arena*, *Asgard Bifrost*, *Festival Malam*, serta skin *Aegis Prime*, *Void Nebula*, *Glacier Prism*, *Aurelia Sovereign*, *Sylvan Emerald*, *Inferno Obsidian*, *Imperial Jade*, *Astral Vanguard*, dan *Solar Eclipse*. |
 
 ---
 
 ## Cara Install & Update
 
-1. Unduh **`COSMIC-MAX-Android-arm64.apk`** melalui tombol download di atas atau lewat halaman **[Releases](https://github.com/lipking-12/cosmic-max-releases/releases/latest)**.
-2. Buka file APK lalu pilih **Install** *(izinkan sumber tidak dikenal jika diminta Android)*.
-3. Untuk versi berikutnya, cukup gunakan tombol **Cek Pembaruan** langsung di dalam aplikasi — data akun, rank, dan skin tetap aman tanpa perlu uninstall.
-
-> **Catatan:** Repositori ini hanya digunakan untuk distribusi resmi rilis APK dan pembaruan aplikasi **COSMIC MAX**.
+1. Tekan tombol **DOWNLOAD APK** di atas.
+2. Buka file `COSMIC-MAX-Android-arm64.apk` yang terunduh lalu pilih **Install** *(izinkan sumber tidak dikenal jika diminta Android)*.
+3. Untuk update versi berikutnya, cukup tekan **Cek Pembaruan** langsung di dalam aplikasi — data akun, rank, dan skin tetap aman tanpa perlu uninstall.
 
 ---
 
 <div align="center">
-  <sub>&copy; COSMIC MAX — All Rights Reserved.</sub>
+  <sub>&copy; COSMIC MAX — Official Android Release Channel</sub>
 </div>
